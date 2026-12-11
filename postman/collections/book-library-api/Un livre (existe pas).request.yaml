@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseURL}}/books/99"
+method: GET
+order: 3000
