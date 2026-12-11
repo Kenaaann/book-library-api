@@ -22,6 +22,10 @@ public class Book {
         this(name, author, pages, false);
     }
 
+    public Book(){
+        this(null,null,0, false);
+    }
+
     public String getTitle() {
         return this.title;
     }
