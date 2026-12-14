@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseURL}}/books"
+method: POST
+body:
+  type: json
+  content: '{ "title": "Dune", "author": "Frank Herbert", "pages": 896, "read": false }'
+order: 5000

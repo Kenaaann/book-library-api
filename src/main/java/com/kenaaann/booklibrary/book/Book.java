@@ -7,23 +7,21 @@ public class Book {
     private boolean read;
 
     private int id;
-    private static int cpt = 1;
 
-    public Book(String name, String author, int pages, boolean read){
+    public Book(String name, String author, int pages, boolean read, int cpt){
         this.title = name;
         this.author = author;
         this.pages = pages;
         this.read = read;
         this.id = cpt;
-        cpt++;
     }
 
-    public Book(String name, String author, int pages){
-        this(name, author, pages, false);
+    public Book(String name, String author, int pages, int cpt){
+        this(name, author, pages, false, cpt);
     }
 
     public Book(){
-        this(null,null,0, false);
+        this(null,null,0, false, 0);
     }
 
     public String getTitle() {
