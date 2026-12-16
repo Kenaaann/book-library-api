@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseURL}}/books/3"
+method: PUT
+body:
+  type: json
+  content: '{ "title": "Kenan le Sage", "author": "Kenan", "pages": 300, "read": true }'
+order: 6000

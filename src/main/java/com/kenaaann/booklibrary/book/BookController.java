@@ -47,10 +47,20 @@ public class BookController {
 
     @PostMapping
     public ResponseEntity<Book> createABook(@RequestBody Book book){
-        Book newBook = new Book(book.getTitle(), book.getAuthor(), book.getPages(), book.getRead(), this.cpt);
-        this.books.put(this.cpt, newBook);
+        book.setId(this.cpt);
+        this.books.put(this.cpt, book);
         this.cpt++;
-        return new ResponseEntity<>(newBook, HttpStatus.CREATED);
+        return new ResponseEntity<>(book, HttpStatus.CREATED);
+    }
+
+    @PutMapping("/{id}")
+    public ResponseEntity<Book> modifyABook(@RequestBody Book book, @PathVariable int id){
+        if(this.books.containsKey(id)){
+            book.setId(id);
+            this.books.put(id, book);
+            return new ResponseEntity<>(book, HttpStatus.OK);
+        }
+        return new ResponseEntity<>(HttpStatus.NOT_FOUND);
     }
 
 }

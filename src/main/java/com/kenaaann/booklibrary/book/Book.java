@@ -1,5 +1,7 @@
 package com.kenaaann.booklibrary.book;
 
+import java.util.Objects;
+
 public class Book {
     private String title;
     private String author;
@@ -40,6 +42,8 @@ public class Book {
         return this.id;
     }
 
+    public void setId(int id) { this.id = id;}
+
     public boolean getRead(){
         return this.read;
     }
@@ -53,5 +57,17 @@ public class Book {
             res += "Not finished.";
         }
         return res;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        Book book = (Book) o;
+        return getPages() == book.getPages() && getRead() == book.getRead() && getId() == book.getId() && Objects.equals(getTitle(), book.getTitle()) && Objects.equals(getAuthor(), book.getAuthor());
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(getTitle(), getAuthor(), getPages(), getRead(), getId());
     }
 }
