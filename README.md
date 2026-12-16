@@ -66,4 +66,4 @@ L'`id` est toujours attribué par le serveur.
 ## Auteur
 
 Kenan Yumer - étudiant en BUT Informatique à l'IUT de Lille
-[Portfolio](https://github.com/Kenaaann/book-library-api) · [LinkedIn](https://www.linkedin.com/in/kenan-yumer/)
+[Portfolio](https://kenaaann.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/kenan-yumer/)
